@@ -1,6 +1,6 @@
 import { SITE_NAME } from "@/lib/constants";
 import { cn } from "@/lib/utils";
-import { IconBrandGithub } from "@tabler/icons-react";
+// import { IconBrandGithub } from "@tabler/icons-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
