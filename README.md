@@ -61,3 +61,34 @@ InstaCard，使用 AI 生成精美知识卡片，支持自动排版、摘要生�
 ## 贡献
 
 我们欢迎任何形式的贡献！如果您有任何改进意见或发现了 bug，请创建 issue 或提交 pull request。
+
+# [Markdown To Poster](https://github.com/gcui-art/markdown-to-image/blob/main/README_CN.md)
+
+这个 React 组件用于将 Markdown 渲染为漂亮的社交媒体图片。此外，该项目还包括一个内置的 WEB Editor，一键部署后，可以当做 Markdown 转海报图片在线编辑器使用。
+
+- [English](./README.md) | [中文](./README_CN.md)
+- [DEMO & WEB Editor](https://readpo.com/zh/poster)
+- [Deploy Editor with Vercel](https://vercel.com/new/clone?repository-url=https://github.com/gcui-art/markdown-to-image&root-directory=example&project-name=markdown-to-image&repository-name=markdown-to-image)
+- [NPM:markdown-to-image](https://www.npmjs.com/package/markdown-to-image)
+
+## 功能
+
+- [x] 将 Markdown 渲染为适合社交分享的海报图片
+- [x] 内置一个模板，支持模板扩展
+- [x] 支持自定义主题，并且已内置9个主题
+- [x] 支持复制为图像
+- [x] 支持一键部署到 Vercel 等
+- [x] 已集成图片跨域代理，可以方便的插入在线图片生成图文海报
+- [x] 支持复制为HTML 代码，可粘贴到电子邮件和一些编辑器中
+- [ ] 更多内置模板
+
+## 如何使用
+
+有两种使用 markdown-to-image 的方式：
+
+- 在项目中集成：markdown-to-image 已导出为一个 React 组件，可以直接集成到您自己的项目中。
+- 使用WEB UI：example路径中自带了一个 WEB Editor，部署后，可以当做在线编辑器使用。
+
+### 在你的项目中集成
+
+`markdown-to-image`导出了一个叫 Md2Poster 的组件以及其他三个子组件，你可以通过 npm 等安装使用。

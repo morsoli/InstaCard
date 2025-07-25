@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绘画艺术风格分类</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0a0a14;
+            background-image: 
+                linear-gradient(rgba(115, 251, 180, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(115, 251, 180, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        .donut-chart {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: conic-gradient(
+                #73FBB4 0% 35%,
+                rgba(115, 251, 180, 0.2) 35% 100%
+            );
+            position: relative;
+        }
+        
+        .donut-chart::before {
+            content: '';
+            position: absolute;
+            width: 70%;
+            height: 70%;
+            background: #0a0a14;
+            border-radius: 50%;
+            top: 15%;
+            left: 15%;
+        }
+        
+        .bar-chart {
+            display: flex;
+            align-items: flex-end;
+            gap: 20px;
+            height: 200px;
+        }
+        
+        .bar {
+            width: 40px;
+            position: relative;
+        }
+        
+        .bar-1 {
+            height: 80%;
+            background: #FF3ECE;
+        }
+        
+        .bar-2 {
+            height: 60%;
+            background: #AB6BFF;
+        }
+        
+        .bar-3 {
+            height: 30%;
+            background: #73FBB4;
+        }
+        
+        .bar-label {
+            position: absolute;
+            bottom: -25px;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+        }
+        
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body class="text-white font-sans">
+    <!-- Slide 1: Title Slide -->
+    <div class="w-full h-screen p-16 flex flex-col">
+        <h1 class="text-5xl font-bold mb-8">绘画艺术风格分类</h1>
+        <p class="text-xl mb-16">传统与现代绘画风格的全面解析</p>
+        
+        <div class="flex flex-1 gap-16 mt-8">
+            <!-- Left column: Donut chart -->
+            <div class="flex-1 flex flex-col">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">风格分布比例</h2>
+                <div class="flex justify-center items-center">
+                    <div class="donut-chart flex items-center justify-center">
+                        <div class="absolute text-3xl">35%</div>
+                    </div>
+                </div>
+                <p class="text-sm mt-4 text-gray-400">数据来源: 2023艺术风格分析报告</p>
+            </div>
+            
+            <!-- Right column: Bar chart -->
+            <div class="flex-1 flex flex-col">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">风格流行度对比</h2>
+                <div class="flex-1 flex items-end">
+                    <div class="bar-chart">
+                        <div class="bar bar-1">
+                            <div class="bar-value">80%</div>
+                            <div class="bar-label">传统</div>
+                        </div>
+                        <div class="bar bar-2">
+                            <div class="bar-value">60%</div>
+                            <div class="bar-label">现代</div>
+                        </div>
+                        <div class="bar bar-3">
+                            <div class="bar-value">30%</div>
+                            <div class="bar-label">新兴</div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm mt-4 text-gray-400">数据来源: 全球艺术趋势调查</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 2: Traditional Styles -->
+    <div class="w-full h-screen p-16 flex flex-col">
+        <h1 class="text-5xl font-bold mb-8">传统绘画艺术风格</h1>
+        <p class="text-xl mb-16">古典技法的传承与发展</p>
+        
+        <div class="flex flex-1 gap-16 mt-8">
+            <!-- Left column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">主要风格</h2>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#FF3ECE] rounded-full"></span>
+                        <span>文艺复兴风格</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#FF3ECE] rounded-full"></span>
+                        <span>巴洛克风格</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#FF3ECE] rounded-full"></span>
+                        <span>洛可可风格</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#FF3ECE] rounded-full"></span>
+                        <span>新古典主义</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#FF3ECE] rounded-full"></span>
+                        <span>浪漫主义</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Right column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">特点与代表人物</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">文艺复兴</h3>
+                        <p class="text-gray-300">强调透视与人体解剖，代表:达芬奇、米开朗基罗</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">巴洛克</h3>
+                        <p class="text-gray-300">动态构图与强烈明暗对比，代表:卡拉瓦乔、鲁本斯</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">浪漫主义</h3>
+                        <p class="text-gray-300">强调情感与自然力量，代表:德拉克洛瓦、特纳</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 3: Modern Digital Styles -->
+    <div class="w-full h-screen p-16 flex flex-col">
+        <h1 class="text-5xl font-bold mb-8">现代数字艺术风格</h1>
+        <p class="text-xl mb-16">技术与艺术的融合创新</p>
+        
+        <div class="flex flex-1 gap-16 mt-8">
+            <!-- Left column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">主要风格</h2>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#AB6BFF] rounded-full"></span>
+                        <span>赛博朋克</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#AB6BFF] rounded-full"></span>
+                        <span>极简主义</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#AB6BFF] rounded-full"></span>
+                        <span>低多边形(Low Poly)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#AB6BFF] rounded-full"></span>
+                        <span>像素艺术</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#AB6BFF] rounded-full"></span>
+                        <span>概念艺术</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Right column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">AI生成中的应用</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">赛博朋克</h3>
+                        <p class="text-gray-300">霓虹灯光与高科技低生活的强烈对比，常用于未来都市场景</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">低多边形</h3>
+                        <p class="text-gray-300">通过减少多边形数量创造独特几何美感，适合游戏资产</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">概念艺术</h3>
+                        <p class="text-gray-300">快速迭代设计理念，广泛应用于影视游戏前期开发</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide 4: Emerging Trends -->
+    <div class="w-full h-screen p-16 flex flex-col">
+        <h1 class="text-5xl font-bold mb-8">新兴流行趋势</h1>
+        <p class="text-xl mb-16">当代艺术的前沿探索</p>
+        
+        <div class="flex flex-1 gap-16 mt-8">
+            <!-- Left column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">热门风格</h2>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#73FBB4] rounded-full"></span>
+                        <span>NFT艺术</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#73FBB4] rounded-full"></span>
+                        <span>生成艺术</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#73FBB4] rounded-full"></span>
+                        <span>AI辅助创作</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#73FBB4] rounded-full"></span>
+                        <span>数据可视化艺术</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="inline-block w-2 h-2 mt-2 mr-2 bg-[#73FBB4] rounded-full"></span>
+                        <span>沉浸式互动艺术</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Right column -->
+            <div class="flex-1">
+                <h2 class="text-2xl mb-6 text-[#73FBB4]">发展趋势</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">生成艺术</h3>
+                        <p class="text-gray-300">算法驱动的创作方式，艺术家担任"策展人"角色</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">AI辅助</h3>
+                        <p class="text-gray-300">MidJourney、Stable Diffusion等工具改变创作流程</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-medium mb-2">沉浸式体验</h3>
+                        <p class="text-gray-300">VR/AR技术创造多感官艺术体验，模糊现实与虚拟界限</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
